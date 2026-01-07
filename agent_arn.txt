@@ -1,0 +1,1 @@
+arn:aws:bedrock-agentcore:us-west-2:632930644527:runtime/agentcore_mcp_server-IZBGEpHspW
